@@ -8,6 +8,10 @@
 
     <title>{{ $title ?? $portfolio['brand'].' — '.$portfolio['name'].' | '.$portfolio['role'] }}</title>
 
+    <link rel="icon" type="image/svg+xml" href="{{ asset('favicon.svg') }}?v=2">
+    <link rel="alternate icon" type="image/png" href="{{ asset('favicon.png') }}?v=2">
+    <link rel="apple-touch-icon" href="{{ asset('favicon.png') }}?v=2">
+
     @fonts
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>

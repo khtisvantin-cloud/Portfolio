@@ -17,10 +17,20 @@
                     </p>
                 </div>
 
-                <a href="{{ route('portfolio.home') }}"
-                   class="inline-flex items-center gap-2 self-start rounded-lg border border-white/15 bg-[#0D1224] px-4 py-2.5 text-sm font-semibold text-white transition hover:border-[#7C5CFF]/60 sm:self-auto">
-                    <span>&larr; View Live Portfolio</span>
-                </a>
+                <div class="flex flex-wrap items-center gap-3 self-start sm:self-auto">
+                    <a href="{{ route('portfolio.home') }}"
+                       class="inline-flex items-center gap-2 rounded-lg border border-white/15 bg-[#0D1224] px-4 py-2.5 text-sm font-semibold text-white transition hover:border-[#7C5CFF]/60">
+                        <span>&larr; View Live Portfolio</span>
+                    </a>
+
+                    <form action="{{ route('manage.logout') }}" method="POST">
+                        @csrf
+                        <button type="submit"
+                                class="inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-rose-500/25 bg-rose-500/10 px-4 py-2.5 text-sm font-semibold text-rose-300 transition hover:bg-rose-500/20">
+                            <span>Lock Studio</span>
+                        </button>
+                    </form>
+                </div>
             </div>
 
             {{-- Flash Success & Validation Alerts --}}
