@@ -1,0 +1,278 @@
+<?php
+
+namespace App\Support;
+
+class PortfolioData
+{
+    /**
+     * Get the complete portfolio dataset used across views and downloads.
+     *
+     * @return array{
+     *     brand: string,
+     *     name: string,
+     *     fullName: string,
+     *     role: string,
+     *     badge: string,
+     *     headlineSuffix: string,
+     *     bio: string,
+     *     aboutHeading: string,
+     *     aboutSummary: string,
+     *     aboutExtended: list<string>,
+     *     experience: list<array{period: string, role: string, company: string, summary: string}>,
+     *     codeCard: array{name: string, skills: list<string>, passion: string},
+     *     heroTech: list<array{name: string, key: string}>,
+     *     stats: list<array{value: string, label: string, icon: string}>,
+     *     skills: list<array{name: string, key: string, level: int}>,
+     *     projects: list<array{
+     *         number: string,
+     *         title: string,
+     *         shortDescription: string,
+     *         longDescription: string,
+     *         image: string,
+     *         category: string,
+     *         stack: list<string>,
+     *         highlights: list<string>,
+     *         liveUrl: string,
+     *         repoUrl: string,
+     *         theme: string
+     *     }>,
+     *     testimonial: array{quote: string, author: string, role: string, avatar: string},
+     *     contact: array{email: string, phone: string, location: string, availability: string},
+     *     socials: list<array{name: string, key: string, url: string}>,
+     *     blogPosts: list<array{slug: string, title: string, excerpt: string, date: string, readTime: string, tag: string}>
+     * }
+     */
+    public static function all(): array
+    {
+        return [
+            'brand' => 'CodeCraft',
+            'name' => 'VANTIN',
+            'fullName' => 'VANTIN',
+            'role' => 'Web Developer',
+            'badge' => "I'M A WEB DEVELOPER",
+            'headlineSuffix' => 'I build things for the web.',
+            'bio' => "I'm a passionate web developer specializing in building exceptional digital experiences with modern technologies.",
+            'aboutHeading' => "I'm passionate about creating digital solutions",
+            'aboutSummary' => 'With 4+ years of experience in web development, I help businesses and individuals bring their ideas to life through clean, efficient, and user-friendly code.',
+            'aboutExtended' => [
+                'I focus on crafting fast, accessible, and visually refined web applications — bridging thoughtful UI engineering with reliable full-stack architecture.',
+                'From early-stage startup MVPs to high-traffic SaaS platforms, I care deeply about maintainable codebases, smooth micro-interactions, and measurable product outcomes.',
+            ],
+            'experience' => [
+                [
+                    'period' => '2024 — Present',
+                    'role' => 'Senior Full-Stack Web Developer',
+                    'company' => 'CodeCraft Studio',
+                    'summary' => 'Leading frontend architecture and full-stack product delivery for SaaS and e-commerce clients.',
+                ],
+                [
+                    'period' => '2022 — 2024',
+                    'role' => 'Frontend Engineer',
+                    'company' => 'TechStart Labs',
+                    'summary' => 'Built design systems, real-time analytics dashboards, and high-converting storefronts in React and TypeScript.',
+                ],
+                [
+                    'period' => '2021 — 2022',
+                    'role' => 'Web Developer',
+                    'company' => 'PixelForge Digital',
+                    'summary' => 'Delivered responsive marketing websites, custom CMS platforms, and interactive web tools.',
+                ],
+            ],
+            'codeCard' => [
+                'name' => 'VANTIN',
+                'skills' => ['HTML', 'CSS', 'JavaScript', 'React'],
+                'passion' => 'Building things for the web',
+            ],
+            'heroTech' => [
+                ['name' => 'HTML5', 'key' => 'html'],
+                ['name' => 'CSS3', 'key' => 'css'],
+                ['name' => 'JavaScript', 'key' => 'javascript'],
+                ['name' => 'TypeScript', 'key' => 'typescript'],
+                ['name' => 'React', 'key' => 'react'],
+                ['name' => 'Node.js', 'key' => 'nodejs'],
+                ['name' => 'Git', 'key' => 'git'],
+            ],
+            'stats' => [
+                [
+                    'value' => '4+',
+                    'label' => 'Years Experience',
+                    'icon' => 'calendar',
+                ],
+                [
+                    'value' => '50+',
+                    'label' => 'Projects Completed',
+                    'icon' => 'code',
+                ],
+                [
+                    'value' => '30+',
+                    'label' => 'Happy Clients',
+                    'icon' => 'smile',
+                ],
+                [
+                    'value' => '100%',
+                    'label' => 'Client Satisfaction',
+                    'icon' => 'trophy',
+                ],
+            ],
+            'skills' => [
+                ['name' => 'HTML', 'key' => 'html', 'level' => 95],
+                ['name' => 'React.js', 'key' => 'react', 'level' => 85],
+                ['name' => 'Node.js', 'key' => 'nodejs', 'level' => 80],
+                ['name' => 'CSS', 'key' => 'css', 'level' => 90],
+                ['name' => 'Next.js', 'key' => 'nextjs', 'level' => 80],
+                ['name' => 'Tailwind CSS', 'key' => 'tailwind', 'level' => 90],
+                ['name' => 'JavaScript', 'key' => 'javascript', 'level' => 90],
+                ['name' => 'TypeScript', 'key' => 'typescript', 'level' => 85],
+                ['name' => 'Git', 'key' => 'git', 'level' => 85],
+            ],
+            'projects' => [
+                [
+                    'number' => '01',
+                    'title' => 'E-Commerce Platform',
+                    'shortDescription' => 'Full-stack e-commerce solution with modern UI/UX',
+                    'longDescription' => 'A high-conversion storefront and headless commerce engine featuring instant search, dynamic cart state, Stripe checkout integration, and a real-time merchant analytics console.',
+                    'image' => '/images/project-ecommerce.jpg',
+                    'category' => 'Full-Stack Commerce',
+                    'stack' => ['Next.js', 'TypeScript', 'Tailwind CSS', 'Node.js', 'Stripe'],
+                    'highlights' => [
+                        'Sub-second product filtering and faceted catalog search',
+                        'Responsive mobile-first checkout with 28% higher conversion',
+                        'Role-based merchant dashboard with live inventory alerts',
+                    ],
+                    'liveUrl' => 'https://ecommerce-demo.vantindev.com',
+                    'repoUrl' => 'https://github.com/vantindev/ecommerce-platform',
+                    'theme' => 'dark',
+                ],
+                [
+                    'number' => '02',
+                    'title' => 'Task Management App',
+                    'shortDescription' => 'Collaborative task management application',
+                    'longDescription' => 'A clean workspace for distributed engineering and design teams with drag-and-drop Kanban boards, sprint velocity charts, live presence cursors, and automated workflow triggers.',
+                    'image' => '/images/project-tasks.jpg',
+                    'category' => 'SaaS Productivity',
+                    'stack' => ['React.js', 'TypeScript', 'Tailwind CSS', 'WebSockets'],
+                    'highlights' => [
+                        'Optimistic drag-and-drop board updates with zero lag',
+                        'Keyboard-first command palette for power users',
+                        'Automated Slack & GitHub PR status synchronization',
+                    ],
+                    'liveUrl' => 'https://tasks-demo.vantindev.com',
+                    'repoUrl' => 'https://github.com/vantindev/task-management-app',
+                    'theme' => 'light',
+                ],
+                [
+                    'number' => '03',
+                    'title' => 'Crypto Dashboard',
+                    'shortDescription' => 'Real-time cryptocurrency tracking dashboard',
+                    'longDescription' => 'An institutional-grade digital asset tracker streaming live order books, portfolio allocation rings, custom price alerts, and interactive multi-timeframe market charts.',
+                    'image' => '/images/project-crypto.jpg',
+                    'category' => 'FinTech Analytics',
+                    'stack' => ['React.js', 'Next.js', 'TypeScript', 'Node.js'],
+                    'highlights' => [
+                        'Live WebSocket market feeds across 150+ trading pairs',
+                        'Interactive portfolio P&L breakdown and tax-ready exports',
+                        'Custom dark-mode telemetry UI engineered for clarity',
+                    ],
+                    'liveUrl' => 'https://crypto-demo.vantindev.com',
+                    'repoUrl' => 'https://github.com/vantindev/crypto-dashboard',
+                    'theme' => 'dark',
+                ],
+                [
+                    'number' => '04',
+                    'title' => 'AI SaaS Analytics',
+                    'shortDescription' => 'Predictive product metrics and funnel intelligence suite',
+                    'longDescription' => 'Self-serve analytics platform that transforms raw product events into natural-language insights, cohort retention curves, and automated anomaly alerts.',
+                    'image' => '/images/project-crypto.jpg',
+                    'category' => 'AI & Data',
+                    'stack' => ['Next.js', 'TypeScript', 'Tailwind CSS', 'PostgreSQL'],
+                    'highlights' => [
+                        'Natural-language SQL query builder with instant chart rendering',
+                        'Cohort retention heatmaps and automated churn warnings',
+                        'Embeddable customer-facing analytics widgets',
+                    ],
+                    'liveUrl' => 'https://analytics-demo.vantindev.com',
+                    'repoUrl' => 'https://github.com/vantindev/ai-saas-analytics',
+                    'theme' => 'dark',
+                ],
+                [
+                    'number' => '05',
+                    'title' => 'Design System Studio',
+                    'shortDescription' => 'Accessible component library and design token hub',
+                    'longDescription' => 'Multi-brand UI kit and documentation portal with live theme switching, WCAG AA contrast verification, and automated Figma-to-Tailwind token syncing.',
+                    'image' => '/images/project-tasks.jpg',
+                    'category' => 'Design Engineering',
+                    'stack' => ['React.js', 'TypeScript', 'Tailwind CSS', 'Storybook'],
+                    'highlights' => [
+                        '45+ accessible primitives with full keyboard navigation',
+                        'Automated design token pipeline from Figma to CSS variables',
+                        'Interactive playground with live code export',
+                    ],
+                    'liveUrl' => 'https://design-demo.vantindev.com',
+                    'repoUrl' => 'https://github.com/vantindev/design-system-studio',
+                    'theme' => 'light',
+                ],
+                [
+                    'number' => '06',
+                    'title' => 'Cloud Storefront Builder',
+                    'shortDescription' => 'Visual page builder for modern digital brands',
+                    'longDescription' => 'Drag-and-drop storefront studio enabling marketing teams to launch high-speed campaign pages with edge caching, A/B testing, and built-in SEO audits.',
+                    'image' => '/images/project-ecommerce.jpg',
+                    'category' => 'Creator Tools',
+                    'stack' => ['Next.js', 'Node.js', 'Tailwind CSS', 'Git'],
+                    'highlights' => [
+                        '99+ Lighthouse performance scores out of the box',
+                        'Real-time visual block editor with responsive previews',
+                        'Built-in split testing and conversion heatmaps',
+                    ],
+                    'liveUrl' => 'https://builder-demo.vantindev.com',
+                    'repoUrl' => 'https://github.com/vantindev/cloud-storefront-builder',
+                    'theme' => 'dark',
+                ],
+            ],
+            'testimonial' => [
+                'quote' => 'VANTIN is an exceptional developer who delivers high-quality work on time. His attention to detail and problem-solving skills are outstanding.',
+                'author' => 'Sarah Johnson',
+                'role' => 'CEO, TechStart',
+                'avatar' => '/images/client-sarah.jpg',
+            ],
+            'contact' => [
+                'email' => 'hello@vantindev.com',
+                'phone' => '+1 (555) 123-4567',
+                'location' => 'San Francisco, CA (Remote Worldwide)',
+                'availability' => 'Available for freelance & full-time opportunities',
+            ],
+            'socials' => [
+                ['name' => 'GitHub', 'key' => 'github', 'url' => 'https://github.com'],
+                ['name' => 'LinkedIn', 'key' => 'linkedin', 'url' => 'https://linkedin.com'],
+                ['name' => 'Twitter', 'key' => 'twitter', 'url' => 'https://x.com'],
+                ['name' => 'Instagram', 'key' => 'instagram', 'url' => 'https://instagram.com'],
+            ],
+            'blogPosts' => [
+                [
+                    'slug' => 'crafting-high-contrast-dark-mode-interfaces',
+                    'title' => 'Crafting High-Contrast Dark Mode Interfaces That Feel Effortless',
+                    'excerpt' => 'How subtle surface elevation, translucent borders, and restrained accent glows elevate modern developer products without visual fatigue.',
+                    'date' => 'Nov 28, 2026',
+                    'readTime' => '6 min read',
+                    'tag' => 'UI Engineering',
+                ],
+                [
+                    'slug' => 'scaling-react-typescript-monorepos',
+                    'title' => 'Scaling React & TypeScript Architectures for Fast-Moving Teams',
+                    'excerpt' => 'Practical patterns for strict typing, modular component boundaries, and predictable state flows in production web applications.',
+                    'date' => 'Nov 12, 2026',
+                    'readTime' => '8 min read',
+                    'tag' => 'Architecture',
+                ],
+                [
+                    'slug' => 'micro-interactions-that-respect-performance',
+                    'title' => 'Micro-Interactions That Delight Without Hurting Core Web Vitals',
+                    'excerpt' => 'Using GPU-composited transforms, IntersectionObserver, and reduced-motion media queries to ship buttery-smooth interfaces.',
+                    'date' => 'Oct 24, 2026',
+                    'readTime' => '5 min read',
+                    'tag' => 'Performance',
+                ],
+            ],
+        ];
+    }
+}
